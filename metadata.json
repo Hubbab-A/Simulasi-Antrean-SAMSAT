@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Antrean SAMSAT (DES)",
+  "description": "Mesin simulasi kejadian diskrit (discrete-event simulation) antrean perpanjangan STNK kantor SAMSAT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
